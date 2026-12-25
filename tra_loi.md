@@ -1,11 +1,8 @@
 # Kết quả kiểm tra bố cục ô tìm đĩa (`.search-form`)
-
-> **Lưu ý:** Thay các giá trị `[... px]` bằng số đo thực tế bạn xem được trong DevTools (mục **Computed** hoặc hộp kích thước khi trỏ vào `<input>` ở từng độ rộng màn hình), sau đó xóa dòng lưu ý này trước khi nộp bài.
-
 ## 1. Bề rộng ô nhập (`.search-form input`)
 
-- **Ở độ rộng màn hình `390 px`:** `[... px]`
-- **Ở độ rộng màn hình `1280 px`:** `[... px]`
+- **Ở độ rộng màn hình `390 px`:** `[227.5 px]`
+- **Ở độ rộng màn hình `1280 px`:** `[1117.1 px]`
 
 ## 2. Đối chiếu vị trí nút "Tìm"
 
